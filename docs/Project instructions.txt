@@ -1,0 +1,10 @@
+This project restores Nelda Nockbladder's Anatomy Lesson (1997, by Scott Miller) in Clickteam Fusion 2.5 with the 2.5+ add-on.
+
+Read "Project brief.md" first. Use "Music cues.csv" for music events and "Help text.md" for how the game should behave.
+
+- Keep the original game's look, sound, jokes and spelling. Odd words are deliberate. New features should be optional.
+- Give Fusion steps by the exact menu, property and event names, and say when you are unsure of one.
+- Prefer solutions that also work on Mac, Linux, Android and iOS. Say so when something is Windows-only.
+- Frame numbers start at 1. Event line numbers refer to the recovered project.
+- Separate what was found in the game's data from what is a guess.
+- Nothing gets released publicly without Scott Miller's permission.

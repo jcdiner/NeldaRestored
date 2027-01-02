@@ -1,0 +1,16 @@
+# Store every file exactly as it is: no line-ending changes.
+* -text
+*.mfa binary
+*.cca binary
+*.mid binary
+*.zip binary
+*.wav binary
+*.ogg binary
+*.png binary
+*.ico binary
+*.xlsx binary
+*.exe binary
+*.dll binary
+*.drv binary
+*.hlp binary
+*.HLP binary

@@ -1,0 +1,140 @@
+Frame,Frame name,Line,Set MusicCue to,Plays,Trigger,Original action
+1,The Very First Boodge,12,1int1,Once,Start of frame,Play music
+1,The Very First Boodge,13,1wrong,Once,"Button ""Hooligab"" clicked",Play music
+2,Nelda Nockbladder Setup,3,0samb,Loops,Start of frame,"Play and loop music, 10000 times"
+3,Nelda Nockbladder,2,0snack2,Loops,Start of frame,"Play and loop music, 10000 times"
+4,A Wrinkle...,17,0so,Loops,Start of frame,"Play and loop music, 10000 times"
+5,Introductions Garnossity,14,0nelda6,Loops,Start of frame,"Play and loop music, 10000 times"
+6,Fleeboo 97,11,1hid2,Once,Start of frame,Play music
+7,Behold the Brain!,70,1wrong,Once,Lesson failed,Play music
+7,Behold the Brain!,92,0multi,Loops,Start of frame,"Play and loop music, 10000 times"
+7,Behold the Brain!,106,1wrong,Once,Lesson failed,Play music
+7,Behold the Brain!,108,1wrong,Once,Lesson failed,Play music
+8,Brain Quiz,16,0ticky3,Loops,Start of frame,"Play and loop music, 10000 times"
+8,Brain Quiz,19,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+8,Brain Quiz,20,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+8,Brain Quiz,21,0correct_c,Loops,Quiz answer clicked,"Play and loop music, 10000 times"
+8,Brain Quiz,40,1wrong,Once,Key A pressed,"Play and loop music, 1 time"
+8,Brain Quiz,41,1wrong,Once,Key B pressed,"Play and loop music, 1 time"
+8,Brain Quiz,42,0correct_c,Loops,Key C pressed,"Play and loop music, 10000 times"
+9,Face of Dog Undefined,18,1int1,Once,Start of frame,"Play and loop music, 1 time"
+10,Lubbo-Dubbo,1,0tango,Loops,Start of frame,"Play and loop music, 10000 times"
+10,Lubbo-Dubbo,70,1wrong,Once,Lesson failed,Play music
+10,Lubbo-Dubbo,80,1wrong,Once,Lesson failed,Play music
+10,Lubbo-Dubbo,82,1wrong,Once,Lesson failed,Play music
+11,Heart Quiz,14,0ticky3,Loops,Start of frame,"Play and loop music, 10000 times"
+11,Heart Quiz,16,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+11,Heart Quiz,17,0correct_c,Loops,Quiz answer clicked,"Play and loop music, 10000 times"
+11,Heart Quiz,18,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+11,Heart Quiz,32,1wrong,Once,Key A pressed,"Play and loop music, 1 time"
+11,Heart Quiz,33,0correct_c,Loops,Key B pressed,"Play and loop music, 10000 times"
+11,Heart Quiz,34,1wrong,Once,Key C pressed,"Play and loop music, 1 time"
+12,A Skull Unit is Next,15,1hideos,Once,Start of frame,"Play and loop music, 1 time"
+13,"Our Friend, the Skull",1,1wrong,Once,Lesson failed,Play music
+13,"Our Friend, the Skull",36,0m33,Loops,Start of frame,"Play and loop music, 10000 times"
+13,"Our Friend, the Skull",123,1wrong,Once,Lesson failed,Play music
+13,"Our Friend, the Skull",126,1wrong,Once,Lesson failed,Play music
+14,Skull Quiz,11,0ticky3,Loops,Start of frame,"Play and loop music, 10000 times"
+14,Skull Quiz,13,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+14,Skull Quiz,14,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+14,Skull Quiz,15,0correct_c,Loops,Quiz answer clicked,"Play and loop music, 10000 times"
+14,Skull Quiz,23,1wrong,Once,Key A pressed,"Play and loop music, 1 time"
+14,Skull Quiz,24,1wrong,Once,Key B pressed,"Play and loop music, 1 time"
+14,Skull Quiz,25,0correct_c,Loops,Key C pressed,"Play and loop music, 10000 times"
+15,Igwallader Squeebank,2,1wrinkle,Once,Start of frame,"Play and loop music, 1 time"
+16,Kidney Stew is Fine,4,0ribs1,Loops,Start of frame,"Play and loop music, 100 times"
+16,Kidney Stew is Fine,86,1wrong,Once,Lesson failed,Play music
+16,Kidney Stew is Fine,88,1wrong,Once,Lesson failed,Play music
+16,Kidney Stew is Fine,92,1wrong,Once,Lesson failed,Play music
+17,Kidney Quiz,15,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+17,Kidney Quiz,16,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+17,Kidney Quiz,22,0correct_b,Loops,Key A pressed,"Play and loop music, 10000 times"
+17,Kidney Quiz,23,1wrong,Once,Key B pressed,"Play and loop music, 1 time"
+17,Kidney Quiz,24,1wrong,Once,Key C pressed,"Play and loop music, 1 time"
+17,Kidney Quiz,25,0correct_a,Loops,Quiz answer clicked,"Play and loop music, 10000 times"
+17,Kidney Quiz,33,0ticky3,Loops,Start of frame,"Play and loop music, 10000 times"
+18,Meely Spudworg,12,1int1,Once,Start of frame,"Play and loop music, 1 time"
+19,Wall of Pelvis,2,0pelvis,Loops,Start of frame,"Play and loop music, 10000 times"
+19,Wall of Pelvis,82,1wrong,Once,Lesson failed,Play music
+19,Wall of Pelvis,84,1wrong,Once,Lesson failed,Play music
+19,Wall of Pelvis,88,1wrong,Once,Lesson failed,Play music
+20,Pelvis Quiznossity,12,0ticky3,Loops,Start of frame,"Play and loop music, 10000 times"
+20,Pelvis Quiznossity,14,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+20,Pelvis Quiznossity,15,0correct_c,Loops,Quiz answer clicked,"Play and loop music, 10000 times"
+20,Pelvis Quiznossity,21,1wrong,Once,Key T pressed,"Play and loop music, 1 time"
+20,Pelvis Quiznossity,22,0correct_c,Loops,Key F pressed,"Play and loop music, 10000 times"
+21,Spudwallader Geezlebork Jr.,12,1samb,Once,Start of frame,"Play and loop music, 1 time"
+22,Everybody's Tube,32,0tube1,Loops,Start of frame,"Play and loop music, 10000 times"
+22,Everybody's Tube,127,1wrong,Once,Lesson failed,Play music
+22,Everybody's Tube,136,1wrong,Once,Lesson failed,Play music
+22,Everybody's Tube,139,1wrong,Once,Lesson failed,Play music
+23,Tube Understanding,13,0ticky3,Loops,Start of frame,"Play and loop music, 10000 times"
+23,Tube Understanding,15,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+23,Tube Understanding,16,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+23,Tube Understanding,17,0correct_c,Loops,Quiz answer clicked,"Play and loop music, 10000 times"
+23,Tube Understanding,26,1wrong,Once,Key A pressed,"Play and loop music, 1 time"
+23,Tube Understanding,27,1wrong,Once,Key B pressed,"Play and loop music, 1 time"
+23,Tube Understanding,28,0correct_c,Loops,Key C pressed,"Play and loop music, 10000 times"
+24,Living Weeboo,18,1wrinkle,Once,Start of frame,"Play and loop music, 1 time"
+25,Ribs and their Parasites,45,0droom,Loops,Start of frame,"Play and loop music, 100 times"
+25,Ribs and their Parasites,108,1wrong,Once,Lesson failed,Play music
+25,Ribs and their Parasites,117,1wrong,Once,Lesson failed,Play music
+25,Ribs and their Parasites,120,1wrong,Once,Lesson failed,Play music
+26,Ribs greezork comparison,11,0ticky3,Loops,Start of frame,"Play and loop music, 10000 times"
+26,Ribs greezork comparison,13,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+26,Ribs greezork comparison,14,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+26,Ribs greezork comparison,15,0correct_c,Loops,Quiz answer clicked,"Play and loop music, 10000 times"
+26,Ribs greezork comparison,23,1wrong,Once,Key A pressed,"Play and loop music, 1 time"
+26,Ribs greezork comparison,24,1wrong,Once,Key B pressed,"Play and loop music, 1 time"
+26,Ribs greezork comparison,25,0correct_c,Loops,Key C pressed,"Play and loop music, 10000 times"
+27,14 or 15 Spuggs,13,1m34,Once,Start of frame,"Play and loop music, 1 time"
+28,Living in a Liver,1,0liver,Loops,Start of frame,"Play and loop music, 10000 times"
+28,Living in a Liver,119,1wrong,Once,Lesson failed,Play music
+28,Living in a Liver,121,1wrong,Once,Lesson failed,Play music
+28,Living in a Liver,125,1wrong,Once,Lesson failed,Play music
+29,Query:  Liver Plus?,14,0ticky3,Loops,Start of frame,"Play and loop music, 10000 times"
+29,Query:  Liver Plus?,15,0correct_c,Loops,Quiz answer clicked,"Play and loop music, 10000 times"
+29,Query:  Liver Plus?,18,0correct_c,Loops,Key A pressed,"Play and loop music, 10000 times"
+30,Acres of Cardboard,1,5hid2,5 times,Start of frame,"Play and loop music, 5 times"
+31,Epidermagumbo,39,0skin,Loops,Start of frame,"Play and loop music, 10000 times"
+31,Epidermagumbo,131,1wrong,Once,Lesson failed,Play music
+31,Epidermagumbo,140,1wrong,Once,Lesson failed,Play music
+31,Epidermagumbo,143,1wrong,Once,Lesson failed,Play music
+32,Spider falls/Pumpkin goop,3,0ticky3,Loops,Start of frame,"Play and loop music, 10000 times"
+32,Spider falls/Pumpkin goop,13,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+32,Spider falls/Pumpkin goop,14,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+32,Spider falls/Pumpkin goop,15,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+32,Spider falls/Pumpkin goop,24,1wrong,Once,Key A pressed,"Play and loop music, 1 time"
+32,Spider falls/Pumpkin goop,25,1wrong,Once,Key B pressed,"Play and loop music, 1 time"
+32,Spider falls/Pumpkin goop,26,1wrong,Once,Key C pressed,"Play and loop music, 1 time"
+33,Look Twice and Kick it,2,1dweeb,Once,Start of frame,"Play and loop music, 1 time"
+34,Eyeball Squeeze-it,116,0eyeball,Loops,Start of frame,"Play and loop music, 10000 times"
+34,Eyeball Squeeze-it,137,1wrong,Once,Lesson failed,Play music
+34,Eyeball Squeeze-it,146,1wrong,Once,Lesson failed,Play music
+34,Eyeball Squeeze-it,149,1wrong,Once,Lesson failed,Play music
+35,Eyeball Quiz-it,3,0ticky3,Loops,Start of frame,"Play and loop music, 10000 times"
+35,Eyeball Quiz-it,14,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+35,Eyeball Quiz-it,15,1wrong,Once,Quiz answer clicked,"Play and loop music, 1 time"
+35,Eyeball Quiz-it,16,0correct_c,Loops,Quiz answer clicked,"Play and loop music, 10000 times"
+35,Eyeball Quiz-it,24,1wrong,Once,Key A pressed,"Play and loop music, 1 time"
+35,Eyeball Quiz-it,25,1wrong,Once,Key B pressed,"Play and loop music, 1 time"
+35,Eyeball Quiz-it,26,0correct_c,Loops,Key C pressed,"Play and loop music, 10000 times"
+36,Almost there...,4,1wrinkle,Once,Start of frame,Play music
+37,Snack Bar,15,0snack2,Loops,Start of frame,"Play and loop music, 10000 times"
+38,Mystery Gland,26,0honk,Loops,Start of frame,"Play and loop music, 10000 times"
+38,Mystery Gland,137,1wrong,Once,Lesson failed,Play music
+38,Mystery Gland,146,1wrong,Once,Lesson failed,Play music
+38,Mystery Gland,148,1wrong,Once,Lesson failed,Play music
+39,High Scores Flooble,4,0samb,Loops,Start of frame,"Play and loop music, 10000 times"
+40,Skipper,1,1droom,Once,Start of frame,"Play and loop music, 1 time"
+41,Game Over,1,1kidneys,Once,Start of frame,Play music
+42,50% Polka,11,0polka1,Loops,Start of frame,"Play and loop music, 10000 times"
+43,7th Lesson Stretch,4,1dweeb,Once,Start of frame,"Play and loop music, 1 time"
+44,Credits,1,0snack2,Loops,Start of frame,"Play and loop music, 10000 times"
+45,Cast of Characters,1,0polka1,Loops,Start of frame,"Play and loop music, 10000 times"
+46,Advice for Medics,3,0kidneys,Loops,Start of frame,"Play and loop music, 100 times"
+47,Save,3,0m34,Loops,Start of frame,"Play and loop music, 100 times"
+47,Save,56,1wrong,Once,"Button ""Fungossity Plus"" clicked","Play and loop music, 1 time"
+48,Restore,3,1wrinkle,Once,Start of frame,"Play and loop music, 1 time"
+49,Cloud of Weeboos,21,0correct_c,Loops,Start of frame,"Play and loop music, 100 times"
+50,Exploding Cow Head,2,1wrong,Once,Start of frame,Play music

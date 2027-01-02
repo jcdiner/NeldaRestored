@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>__TITLE__</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;background:#c0c0c0;color:#000;font:13px Tahoma,"MS Sans Serif",Arial,sans-serif;color-scheme:light}
+button,input{font:inherit;color:#000}
+.bar{display:flex;flex-wrap:wrap;gap:2px;padding:4px;border-bottom:1px solid #808080}
+.bar button,.tabs button{background:#c0c0c0;border:2px solid;border-color:#fff #404040 #404040 #fff;padding:4px 11px;cursor:pointer}
+.bar button:active,.bar button[aria-pressed=true],.tabs button[aria-selected=true]{border-color:#404040 #fff #fff #404040}
+.bar button:disabled{color:#808080;text-shadow:1px 1px #fff;cursor:default}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:1px dotted #000;outline-offset:-4px}
+main{flex:1;display:flex;min-height:0}
+#side{width:290px;display:flex;flex-direction:column;border-right:2px solid #808080}
+#side[hidden]{display:none}
+.tabs{display:flex;padding:4px 4px 0;gap:2px}.tabs button{flex:1;padding:3px}
+#q{margin:4px;padding:4px;border:2px solid;border-color:#808080 #fff #fff #808080}
+#list{flex:1;overflow:auto;background:#fff;margin:4px;border:2px solid;border-color:#808080 #fff #fff #808080;padding:5px}
+#list a{display:block;color:#000;text-decoration:none;padding:2px 4px}#list a:hover{text-decoration:underline}
+#list a.on{background:#000080;color:#fff}#list details>*:not(summary){margin-left:18px}
+#list summary{cursor:pointer;padding:2px 0}#list summary a{display:inline}#list .sub{padding-left:18px}#list .none{padding:4px;color:#555}
+#list .hit{display:block;color:#555;font-size:12px}#list a.on .hit{color:#fff}
+#view{flex:1;display:flex;flex-direction:column;min-width:0;background:#fff}
+#ns{background:#ffff80;border-bottom:1px solid #000;padding:4px 10px}#ns:empty{display:none}
+#body{flex:1;overflow:auto;padding:8px 10px 40px;outline:0}
+#ns p:last-child{margin-bottom:4pt!important}
+p{line-height:1.2}p span{white-space:pre-wrap}
+table{border-collapse:collapse;table-layout:fixed}td{vertical-align:top;padding:0}
+a.lk{color:inherit;text-decoration:none;cursor:pointer}a.lk:hover span{background:#ffffb0}
+.pic{position:relative;display:inline-block;text-indent:0;vertical-align:bottom}.pic.left{float:left;margin-right:6px}.pic.right{float:right}
+.pic .b{display:block;image-rendering:pixelated}.pic a{position:absolute}.pic a:hover{outline:1px solid #f00}
+.tab{display:inline-block;width:8px}
+#pop{position:fixed;z-index:9;background:#fff;border:1px solid #000;box-shadow:5px 5px 0 #808080;padding:8px 10px;max-width:min(560px,92vw);max-height:80vh;overflow:auto}#pop[hidden]{display:none}
+.st{padding:2px 8px;border-top:1px solid #fff;font-size:12px}
+@media(max-width:700px){#side{position:absolute;z-index:5;background:#c0c0c0;top:78px;bottom:0;width:86vw}}
+@media print{.bar,#side,.st{display:none}body,main,#view,#body{display:block;height:auto;overflow:visible;background:#fff}}
+/*CSS*/
+a.lk span{text-decoration:none}a.hs span{color:#008000;text-decoration:underline}a.hs[data-k=popup] span{text-decoration:underline dotted}
+</style></head><body>
+<div class="bar" role="toolbar"><button id="bc">Contents</button><button id="bs" aria-pressed="true">Topics</button><button id="bb">Back</button><button id="bp">Print</button><button id="bl" title="Previous topic">&lt;&lt;</button><button id="br" title="Next topic">&gt;&gt;</button></div>
+<main><div id="side"><div class="tabs" role="tablist"><button role="tab" data-m="c">Contents</button><button role="tab" data-m="i">Index</button><button role="tab" data-m="s">Search</button></div><input id="q" type="search" hidden><div id="list"></div></div>
+<div id="view"><div id="ns"></div><div id="body" tabindex="-1"></div></div></main><div class="st">__COPY__</div><div id="pop" role="dialog" hidden></div>
+<script id="d" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('d').textContent),T=D.T,$=i=>document.getElementById(i);let cur=-1,mode='c',hist=[];
+const plain=T.map(t=>{const e=document.createElement('div');e.innerHTML=t.n+t.b;e.querySelectorAll('p,td').forEach(p=>p.append(' '));return e.textContent.replace(/\s+/g,' ')});
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function tabs(root){const PT=96/72;root.querySelectorAll('.tab').forEach(s=>{const p=s.closest('p'),li=+p.dataset.li,box=p.getBoundingClientRect().left-li*PT;
+ const x=(s.getBoundingClientRect().left-box)/PT;let st=(p.dataset.tabs||'').split(' ').filter(Boolean).map(Number);if(li>0)st.push(li);st.sort((a,b)=>a-b);
+ let n=st.find(v=>v>x+1);if(n===undefined)n=(Math.floor(x/36+.03)+1)*36;s.style.width=(n-x)*PT+'px'})}
+function show(i,r,push=true){closePop();if(push&&cur>=0)hist.push([cur,$('body').scrollTop]);cur=i;const t=T[i];$('ns').innerHTML=t.n;$('body').innerHTML=t.b;tabs($('view'));$('body').scrollTop=0;
+ if(r){const e=$('t'+i+'r'+r);if(e&&$('body').contains(e))$('body').scrollTop=e.offsetTop-$('body').offsetTop}
+ $('bb').disabled=!hist.length;$('bl').disabled=t.p<0;$('br').disabled=t.x<0;try{history.replaceState(null,'','#t'+i)}catch(e){}mark()}
+function mark(){let on;$('list').querySelectorAll('a').forEach(a=>{const v=+a.dataset.t===cur;a.classList.toggle('on',v);if(v&&!on)on=a});if(on){let d=on.closest('summary')?on.closest('details').parentElement.closest('details'):on.closest('details');while(d){d.open=true;d=d.parentElement.closest('details')}on.scrollIntoView({block:'nearest'})}}
+function closePop(){$('pop').hidden=true;$('pop').innerHTML=''}
+function pop(i,a){const p=$('pop'),b=a.getBoundingClientRect();p.innerHTML=(T[i].n+T[i].b).replace(/ id="[^"]*"/g,'');p.hidden=false;p.style.left=p.style.top='0px';tabs(p);const r=p.getBoundingClientRect();
+ p.style.left=Math.max(6,Math.min(b.left,innerWidth-r.width-12))+'px';let y=b.bottom+4;if(y+r.height>innerHeight-10)y=Math.max(6,b.top-r.height-8);p.style.top=y+'px'}
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-t]');if(a){e.preventDefault();const i=+a.dataset.t;if(a.dataset.k==='popup')pop(i,a);else show(i,+a.dataset.r||0);return}if(!$('pop').hidden&&!e.target.closest('#pop'))closePop()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePop();if(e.target.id!=='q'){if(e.key==='<'||e.key===',')$('bl').click();if(e.key==='>'||e.key==='.')$('br').click();if(e.key==='Backspace'){e.preventDefault();$('bb').click()}}});
+const L=(i,h,c)=>`<a href="#t${i}" data-t="${i}" class="${c||''}">${h||esc(T[i].t)}</a>`;
+function list(){const q=$('q').value.trim().toLowerCase();let h='';$('q').hidden=mode==='c';$('q').placeholder=mode==='i'?'Type the first few letters':'Search all help text';
+ if(mode==='c')h=D.tree.map(function f([a,k]){return k.length?`<details><summary>${L(a)}</summary>${k.map(f).join('')}</details>`:L(a)}).join('');
+ if(mode==='i')h=D.kw.filter(k=>k[0].toLowerCase().includes(q)).map(([w,t])=>t.length===1?L(t[0],esc(w)):`<div>${esc(w)}</div>`+t.map(i=>L(i,0,'sub')).join('')).join('');
+ if(mode==='s'&&q)h=T.map((t,i)=>{const p=plain[i],k=p.toLowerCase().indexOf(q),z=t.t.toLowerCase().includes(q);return k<0&&!z?'':[z?0:1,L(i,esc(t.t)+(k<0?'':`<span class="hit">${esc((k>30?'…':'')+p.slice(Math.max(0,k-30),k+50))}…</span>`))]}).filter(Boolean).sort((a,b)=>a[0]-b[0]).map(x=>x[1]).join('');
+ $('list').innerHTML=h||`<div class="none">${mode==='s'&&!q?'Type a word to search every topic.':'Nothing found.'}</div>`;document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.m===mode));mark()}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{mode=b.dataset.m;$('q').value='';list();if(mode!=='c')$('q').focus()});$('q').oninput=list;
+$('bc').onclick=()=>show(D.home);$('bs').onclick=()=>{const s=$('side');s.hidden=!s.hidden;$('bs').setAttribute('aria-pressed',!s.hidden)};
+$('bb').onclick=()=>{const h=hist.pop();if(h){show(h[0],0,false);$('body').scrollTop=h[1]}};$('bp').onclick=()=>print();$('bl').onclick=()=>T[cur].p>=0&&show(T[cur].p);$('br').onclick=()=>T[cur].x>=0&&show(T[cur].x);
+if(innerWidth<700)$('bs').click();list();const m=/^#t(\d+)$/.exec(location.hash);show(m&&T[m[1]]?+m[1]:D.home,0,false);
+</script></body></html>
